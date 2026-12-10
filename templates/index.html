@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Palangga | Global Communication</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="logo">
+                PALANGGA<span>.</span>
+            </div>
+
+            <div class="header-right">
+                <span>Global Communication</span>
+            </div>
+
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+                        <!-- SIDEBAR -->
+            <aside class="sidebar">
+
+                <h3>MAIN MENU</h3>
+
+                <nav class="navigation">
+
+                    <a href="#" class="nav-item active" data-page="chat">
+                        Global Chat
+                    </a>
+
+                    <a href="#" class="nav-item" data-page="voice">
+                        Voice Calls
+                    </a>
+
+                    <a href="#" class="nav-item" data-page="video">
+                        Video Calls
+                    </a>
+
+                </nav>
+
+            </aside>
+
+                <h3>MAIN MENU</h3>
+
+                <nav class="navigation">
+
+                    <a href="#" class="nav-item active">
+                        Global Chat
+                    </a>
+
+                    <a href="#" class="nav-item">
+<nav class="navigation">
+
+    <a href="#" class="nav-item active" data-page="chat">
+        Global Chat
+    </a>
+
+    <a href="#" class="nav-item" data-page="voice">
+        Voice Calls
+    </a>
+
+    <a href="#" class="nav-item" data-page="video">
+        Video Calls
+    </a>
+
+</nav>
+                        Voice Calls
+                    </a>
+
+                    <a href="#" class="nav-item">
+                        Video Calls
+                    </a>
+
+                </nav>
+
+            </aside>
+
+            <!-- WORKSPACE -->
+            <section class="chat-area" id="workspace">
+
+                <h1>Welcome to Palangga!</h1>
+
+                <p>
+                    Connect with people around the world.
+                    Your global communication journey starts here.
+                </p>
+
+                <!-- FEATURE CARDS -->
+                <div class="feature-grid">
+
+                    <div class="feature-card">
+                        <h2>Global Chat</h2>
+                        <p>Connect through real-time messaging.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h2>Voice Calls</h2>
+                        <p>Talk with people around the world.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h2>Video Calls</h2>
+                        <p>Meet face-to-face from anywhere.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
+
